@@ -1,0 +1,5 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Light theme for day mode - automatically used in light system theme -->
+    <style name="Theme.Task51" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material Design 3 цвета (тёмная тема) -->
+    <color name="primary">#FFD0BCFF</color>
+    <color name="primary_variant">#FFBB86FC</color>
+    <color name="secondary">#FFCFF4F1</color>
+    <color name="secondary_variant">#FF03DAC5</color>
+    <color name="tertiary">#FFBDEAD4</color>
+    <color name="surface">#FF1C1B1F</color>
+    <color name="background">#FF1C1B1F</color>
+    <color name="error">#FFF2B8B5</color>
+    <color name="on_primary">#FF21005E</color>
+    <color name="on_secondary">#FF003730</color>
+    <color name="on_tertiary">#FF003725</color>
+    <color name="on_background">#FFE6E0EA</color>
+    <color name="on_surface">#FFE6E0EA</color>
+</resources>

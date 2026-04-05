@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Light Theme Colors -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Primary Colors Light -->
+    <color name="primary_light">#FF6650A4</color>
+    <color name="primary_container_light">#FFEADDFF</color>
+    <color name="on_primary_light">#FFFFFFFF</color>
+    <color name="on_primary_container_light">#FF21005E</color>
+    
+    <!-- Secondary Colors Light -->
+    <color name="secondary_light">#FF625B71</color>
+    <color name="secondary_container_light">#FFE8DEF8</color>
+    <color name="on_secondary_light">#FFFFFFFF</color>
+    <color name="on_secondary_container_light">#FF1E192B</color>
+    
+    <!-- Background Colors Light -->
+    <color name="background_light">#FFFFFBFE</color>
+    <color name="surface_light">#FFFFFBFE</color>
+    <color name="on_background_light">#FF1C1B1F</color>
+    <color name="on_surface_light">#FF1C1B1F</color>
+</resources>

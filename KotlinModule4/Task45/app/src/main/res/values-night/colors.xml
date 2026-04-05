@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark Theme Colors -->
+    <color name="purple_200">#FFD0BCFF</color>
+    <color name="purple_500">#FFCCC2DC</color>
+    <color name="purple_700">#FFB8ADFF</color>
+    <color name="teal_200">#FFB0F0E8</color>
+    <color name="teal_700">#FF65EDD3</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFF5F5F5</color>
+    
+    <!-- Primary Colors Dark -->
+    <color name="primary_dark">#FFD0BCFF</color>
+    <color name="primary_container_dark">#FF4F378B</color>
+    <color name="on_primary_dark">#FF371E55</color>
+    <color name="on_primary_container_dark">#FFEADDFF</color>
+    
+    <!-- Secondary Colors Dark -->
+    <color name="secondary_dark">#FFCCC2DC</color>
+    <color name="secondary_container_dark">#FF4A4458</color>
+    <color name="on_secondary_dark">#FF332D41</color>
+    <color name="on_secondary_container_dark">#FFE8DEF8</color>
+    
+    <!-- Background Colors Dark -->
+    <color name="background_dark">#FF1C1B1F</color>
+    <color name="surface_dark">#FF1C1B1F</color>
+    <color name="on_background_dark">#FFE6E1E6</color>
+    <color name="on_surface_dark">#FFE6E1E6</color>
+</resources>
